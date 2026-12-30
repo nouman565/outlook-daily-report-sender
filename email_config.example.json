@@ -1,0 +1,14 @@
+{
+  "report_dir": ".",
+  "report_prefix": "daily_results",
+  "from_account": "you@example.com",
+  "to": [
+    "manager@example.com"
+  ],
+  "cc": [
+    "team@example.com"
+  ],
+  "subject_template": "Daily Operations Report - {date} ({count} record(s))",
+  "body_template": "Hi Team,\n\nPlease find attached today's report ({date}, {count} record(s) processed).\n\nBest regards,\nYour Name",
+  "auto_send": false
+}
